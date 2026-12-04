@@ -8,6 +8,7 @@ function Home() {
       <div className="flex justify-around flex-wrap">
         {products.map((item) => (
           <ProductCard
+            id={item.id}
             title={item.title}
             price={item.price}
             image={item.image}
