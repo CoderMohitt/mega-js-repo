@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  /* surfaces */
+  --color-canvas: #f8f8f5;
+  --color-sidebar: #f1f3ec;
+  --color-surface: #ffffff;
+  --color-line: #e7e9e2;
+
+  /* text */
+  --color-ink: #1f3a2f;
+  --color-muted: #7b837c;
+
+  /* brand greens */
+  --color-brand: #2a5a44;
+  --color-brand-dark: #214a37;
+  --color-tint: #eaf0e3;
+  --color-tint-line: #dde6d3;
+
+  /* list tags */
+  --color-work: #e6eedf;
+  --color-work-ink: #2f5d45;
+  --color-personal: #fbe9dd;
+  --color-personal-ink: #8a5836;
+  --color-learning: #e9e7f5;
+  --color-learning-ink: #5a5394;
+
+  /* list dots */
+  --color-dot-work: #7a9a7e;
+  --color-dot-personal: #c9a07a;
+  --color-dot-learning: #8f86bd;
+
+  /* priority flag */
+  --color-flag: #b9473a;
+}
+
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+}
